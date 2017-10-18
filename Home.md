@@ -10,6 +10,21 @@ from the `C:\Users\yosef\Documents\Visual Studio 2017\Projects\libstruct\SWIG` d
 import structural
 ls = structural.LibStructural.getInstance()
 ls.loadSBMLFromFile(r"C:\Users\yosef\Documents\Visual Studio 2017\Projects\structMain\sbml_test_models\model_1.xml")
-ls.analyzeWithQR()
+ls.analyzeWithQR() # need to call this before getting any of the matricies
 m = ls.getStoichiometryMatrix()
+
+
+print('get number of rows')
+print(m.numRows())
+print('get number of cols')
+print(m.numCols())
+print('get element at 0x0 corner')
+print(m.get(0,0))
+# convert the stoichiometry matrix to numpy
+print('numpy result')
+print(m.toNumpy())
+# or just print it directly
+print('print on libstruct matrix')
+print(m)
+
 ```
