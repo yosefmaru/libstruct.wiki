@@ -27,4 +27,7 @@ print(m.toNumpy())
 print('print on libstruct matrix')
 print(m)
 
+print('Nr')
+Nr = ls.getNrMatrix()
+print(Nr)
 ```
