@@ -6,7 +6,7 @@ from the `C:\Users\yosef\Documents\Visual Studio 2017\Projects\libstruct\SWIG` d
 
 # To run the analysis
 
-```
+```python
 import structural
 ls = structural.LibStructural.getInstance()
 ls.loadSBMLFromFile(r"C:\Users\yosef\Documents\Visual Studio 2017\Projects\structMain\sbml_test_models\model_1.xml")
